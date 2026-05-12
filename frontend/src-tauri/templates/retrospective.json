@@ -1,44 +1,44 @@
 {
-      "name": "Retrospective (Agile)",
-      "description": "Sprint retrospective template for continuous improvement.",
+      "name": "Ретроспектива (Agile)",
+      "description": "Шаблон ретроспективы спринта для непрерывного улучшения.",
       "sections": [
         {
-          "title": "Sprint",
-          "instruction": "Sprint name/number and date range",
+          "title": "Спринт",
+          "instruction": "Название или номер спринта и диапазон дат",
           "format": "string"
         },
         {
-          "title": "Attendance",
-          "instruction": "List of participants",
+          "title": "Участники",
+          "instruction": "Список участников",
           "format": "list"
         },
         {
-          "title": "Start Doing",
-          "instruction": "Actions or experiments to start next sprint",
+          "title": "Начать делать",
+          "instruction": "Действия или эксперименты, которые нужно начать в следующем спринте",
           "format": "list",
-          "item_format": "| **Idea** | **Proposer** |\n| --- | --- |"
+          "item_format": "| **Идея** | **Инициатор** |\n| --- | --- |"
         },
         {
-          "title": "Stop Doing",
-          "instruction": "Practices to stop",
+          "title": "Перестать делать",
+          "instruction": "Практики, которые нужно прекратить",
           "format": "list",
-          "item_format": "| **Practice** | **Reason** |\n| --- | --- |"
+          "item_format": "| **Практика** | **Причина** |\n| --- | --- |"
         },
         {
-          "title": "Continue Doing",
-          "instruction": "Practices to continue",
+          "title": "Продолжать делать",
+          "instruction": "Практики, которые нужно продолжать",
           "format": "list",
-          "item_format": "| **Practice** | **Notes** |\n| --- | --- |"
+          "item_format": "| **Практика** | **Заметки** |\n| --- | --- |"
         },
         {
-          "title": "Action Items",
-          "instruction": "Concrete experiments with owners and success metrics",
+          "title": "Задачи",
+          "instruction": "Конкретные эксперименты с ответственными и метриками успеха",
           "format": "list",
-          "item_format": "| **Owner** | **Task** | **Due Date** | **Success Metric** |\n| --- | --- | --- | --- |"
+          "item_format": "| **Ответственный** | **Задача** | **Срок** | **Метрика успеха** |\n| --- | --- | --- | --- |"
         },
         {
-          "title": "Notes & Votes",
-          "instruction": "Summary and top-voted items",
+          "title": "Заметки и голоса",
+          "instruction": "Резюме и пункты с наибольшим числом голосов",
           "format": "paragraph"
         }
       ]

@@ -72,7 +72,7 @@ impl Template {
 
     /// Generates a clean markdown template structure
     pub fn to_markdown_structure(&self) -> String {
-        let mut markdown = String::from("# <Add Title here>\n\n");
+        let mut markdown = String::from("# <Добавьте заголовок здесь>\n\n");
 
         for section in &self.sections {
             markdown.push_str(&format!("**{}**\n\n", section.title));
@@ -84,7 +84,7 @@ impl Template {
     /// Generates section-specific instructions for the LLM
     pub fn to_section_instructions(&self) -> String {
         let mut instructions = String::from(
-            "- **For the main title (`# [AI-Generated Title]`):** Analyze the entire transcript and create a concise, descriptive title for the meeting.\n"
+            "- **For the main title (`# [AI-Generated Title]`):** Analyze the entire transcript and create a concise, descriptive Russian title for the meeting.\n"
         );
 
         for section in &self.sections {

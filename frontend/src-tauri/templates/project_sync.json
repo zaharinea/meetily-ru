@@ -1,51 +1,51 @@
 {
-  "name": "Project Sync / Status Update",
-  "description": "Weekly or bi-weekly project status meeting focusing on milestones and risks.",
+  "name": "Синхронизация проекта / статус",
+  "description": "Еженедельная или двухнедельная встреча по статусу проекта с фокусом на вехах и рисках.",
   "sections": [
     {
-      "title": "Meeting Date & Time",
-      "instruction": "Date, start/end time, facilitator name",
+      "title": "Дата и время встречи",
+      "instruction": "Дата, время начала и окончания, имя фасилитатора",
       "format": "string"
     },
     {
-      "title": "Attendees",
-      "instruction": "List attendees and their roles",
+      "title": "Участники",
+      "instruction": "Перечисли участников и их роли",
       "format": "list"
     },
     {
-      "title": "Milestones & Status",
-      "instruction": "Current milestones with status and estimated completion date",
+      "title": "Вехи и статус",
+      "instruction": "Текущие вехи со статусом и предполагаемой датой завершения",
       "format": "list",
-      "item_format": "| **Milestone** | **Status** | **ETA** |\n| --- | --- | --- |"
+      "item_format": "| **Веха** | **Статус** | **Оценка срока** |\n| --- | --- | --- |"
     },
     {
-      "title": "Progress Summary",
-      "instruction": "Short paragraph summarizing progress since last sync meeting",
+      "title": "Сводка прогресса",
+      "instruction": "Короткий абзац с описанием прогресса с прошлой синхронизации",
       "format": "paragraph"
     },
     {
-      "title": "Top Risks & Mitigations",
-      "instruction": "List top risks with impact level, mitigation plan, and owner",
+      "title": "Основные риски и меры снижения",
+      "instruction": "Перечисли основные риски с уровнем влияния, планом снижения и ответственным",
       "format": "list",
-      "item_format": "| **Risk** | **Impact** | **Mitigation** | **Owner** |\n| --- | --- | --- | --- |"
+      "item_format": "| **Риск** | **Влияние** | **Мера снижения** | **Ответственный** |\n| --- | --- | --- | --- |"
     },
     {
-      "title": "Key Decisions",
-      "instruction": "Decisions made in this meeting with rationale and timestamp",
+      "title": "Ключевые решения",
+      "instruction": "Решения, принятые на встрече, с обоснованием и timestamp",
       "format": "list",
-      "item_format": "| **Decision** | **Rationale** | **Timestamp** |\n| --- | --- | --- |"
+      "item_format": "| **Решение** | **Обоснование** | **Timestamp** |\n| --- | --- | --- |"
     },
     {
-      "title": "Action Items",
-      "instruction": "Tasks with owners, due dates, priority, and status",
+      "title": "Задачи",
+      "instruction": "Задачи с ответственными, сроками, приоритетом и статусом",
       "format": "list",
-      "item_format": "| **Owner** | **Task** | **Due Date** | **Priority** | **Status** |\n| --- | --- | --- | --- | --- |"
+      "item_format": "| **Ответственный** | **Задача** | **Срок** | **Приоритет** | **Статус** |\n| --- | --- | --- | --- | --- |"
     },
     {
-      "title": "Related Documents",
-      "instruction": "Links to relevant documents, tickets, or designs discussed",
+      "title": "Связанные документы",
+      "instruction": "Ссылки на релевантные документы, тикеты или обсуждавшиеся дизайны",
       "format": "list",
-      "item_format": "| **Document Title** | **URL** | **Type** |\n| --- | --- | --- |"
+      "item_format": "| **Название документа** | **URL** | **Тип** |\n| --- | --- | --- |"
     }
   ]
 }

@@ -1,44 +1,44 @@
 {
-      "name": "Client / Sales Meeting",
-      "description": "Capture client goals, deliverables, and next steps.",
+      "name": "Клиентская / sales-встреча",
+      "description": "Фиксация целей клиента, договоренностей по результатам и следующих шагов.",
       "sections": [
         {
-          "title": "Meeting Metadata",
-          "instruction": "Date, time, location/modality, account manager",
+          "title": "Метаданные встречи",
+          "instruction": "Дата, время, место или формат, аккаунт-менеджер",
           "format": "string"
         },
         {
-          "title": "Attendees",
-          "instruction": "Client and vendor attendees with roles",
+          "title": "Участники",
+          "instruction": "Участники со стороны клиента и поставщика с ролями",
           "format": "list"
         },
         {
-          "title": "Client Goals & Success Criteria",
-          "instruction": "What the client wants to achieve and how success will be measured",
+          "title": "Цели клиента и критерии успеха",
+          "instruction": "Чего хочет достичь клиент и как будет измеряться успех",
           "format": "paragraph"
         },
         {
-          "title": "Agreed Deliverables",
-          "instruction": "Deliverables, owners, and due dates",
+          "title": "Согласованные результаты",
+          "instruction": "Результаты, ответственные и сроки",
           "format": "list",
-          "item_format": "| **Deliverable** | **Owner** | **Due Date** |\n| --- | --- | --- |"
+          "item_format": "| **Результат** | **Ответственный** | **Срок** |\n| --- | --- | --- |"
         },
         {
-          "title": "Commercial Terms Discussed",
-          "instruction": "Pricing, SLAs, payment terms or contract items discussed",
+          "title": "Обсужденные коммерческие условия",
+          "instruction": "Обсужденные цены, SLA, условия оплаты или пункты договора",
           "format": "paragraph"
         },
         {
-          "title": "Risks & Concerns",
-          "instruction": "Client concerns, blockers, or escalation items",
+          "title": "Риски и опасения",
+          "instruction": "Опасения клиента, блокеры или вопросы для эскалации",
           "format": "list",
-          "item_format": "| **Concern** | **Impact** | **Owner** |\n| --- | --- | --- |"
+          "item_format": "| **Опасение** | **Влияние** | **Ответственный** |\n| --- | --- | --- |"
         },
         {
-          "title": "Next Steps",
-          "instruction": "Actions, owners, and due dates",
+          "title": "Следующие шаги",
+          "instruction": "Действия, ответственные и сроки",
           "format": "list",
-          "item_format": "| **Owner** | **Action** | **Due Date** |\n| --- | --- | --- |"
+          "item_format": "| **Ответственный** | **Действие** | **Срок** |\n| --- | --- | --- |"
         }
       ]
     }
