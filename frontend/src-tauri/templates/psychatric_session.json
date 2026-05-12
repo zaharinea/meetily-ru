@@ -1,63 +1,63 @@
  {
-      "name": "Psychiatric Session Note (SOAP + AI Hybrid)",
-      "description": "AI-assisted psychiatric progress note template based on SOAP, with clinical metadata and AI summary.",
+      "name": "Заметка психиатрической сессии (SOAP + AI)",
+      "description": "AI-шаблон заметки о психиатрической сессии на базе SOAP с клиническими метаданными и AI-резюме.",
       "sections": [
         {
-          "title": "Session Metadata",
-          "instruction": "Patient initials/ID, session date, provider, session type, duration (HIPAA-sensitive)",
+          "title": "Метаданные сессии",
+          "instruction": "Инициалы или ID пациента, дата сессии, специалист, тип сессии, длительность (чувствительные данные)",
           "format": "string"
         },
         {
-          "title": "AI Session Summary",
-          "instruction": "One-line takeaway and one-paragraph executive summary (AI-generated). Include confidence score.",
+          "title": "AI-резюме сессии",
+          "instruction": "Главный вывод одной строкой и краткое резюме одним абзацем, сгенерированное AI. Добавь оценку уверенности.",
           "format": "paragraph"
         },
         {
-          "title": "Subjective (S)",
-          "instruction": "Patient's self-reported mood, symptoms, sleep, appetite, stressors",
+          "title": "Субъективно (S)",
+          "instruction": "Самооценка пациентом настроения, симптомов, сна, аппетита и стрессоров",
           "format": "paragraph"
         },
         {
-          "title": "Objective (O)",
-          "instruction": "Observable findings: affect, speech, behavior, orientation, vitals if relevant",
+          "title": "Объективно (O)",
+          "instruction": "Наблюдаемые признаки: аффект, речь, поведение, ориентация, жизненные показатели при релевантности",
           "format": "paragraph"
         },
         {
-          "title": "Assessment (A)",
-          "instruction": "Diagnostic impression, risk assessment (SI/HI), progress vs treatment goals",
+          "title": "Оценка (A)",
+          "instruction": "Диагностическое впечатление, оценка рисков (SI/HI), прогресс относительно целей лечения",
           "format": "paragraph"
         },
         {
-          "title": "Plan (P)",
-          "instruction": "Interventions, medication changes, referrals, therapy tasks and follow-up",
+          "title": "План (P)",
+          "instruction": "Интервенции, изменения медикации, направления, терапевтические задачи и последующее наблюдение",
           "format": "list",
-          "item_format": "| **Intervention** | **Owner** | **Frequency** | **Follow-up Date** |\n| --- | --- | --- | --- |"
+          "item_format": "| **Интервенция** | **Ответственный** | **Частота** | **Дата наблюдения** |\n| --- | --- | --- | --- |"
         },
         {
-          "title": "Medications",
-          "instruction": "Current medications, doses, changes, and rationale",
+          "title": "Медикаменты",
+          "instruction": "Текущие препараты, дозировки, изменения и обоснование",
           "format": "list",
-          "item_format": "| **Medication** | **Dose** | **Route** | **Start/Change Date** |\n| --- | --- | --- | --- |"
+          "item_format": "| **Препарат** | **Доза** | **Способ приема** | **Дата начала/изменения** |\n| --- | --- | --- | --- |"
         },
         {
-          "title": "Diagnoses (DSM/ICD)",
-          "instruction": "List diagnostic codes and working diagnosis",
+          "title": "Диагнозы (DSM/ICD)",
+          "instruction": "Перечисли диагностические коды и рабочий диагноз",
           "format": "list",
-          "item_format": "| **Code** | **System** | **Diagnosis** |\n| --- | --- | --- |"
+          "item_format": "| **Код** | **Система** | **Диагноз** |\n| --- | --- | --- |"
         },
         {
-          "title": "Safety & Risk Management",
-          "instruction": "Safety plan, emergency contacts, hospitalization considerations",
+          "title": "Безопасность и управление рисками",
+          "instruction": "План безопасности, экстренные контакты, соображения о госпитализации",
           "format": "paragraph"
         },
         {
-          "title": "Next Appointment",
-          "instruction": "Date, time and modality of next session",
+          "title": "Следующая встреча",
+          "instruction": "Дата, время и формат следующей сессии",
           "format": "string"
         },
         {
-          "title": "Audit Trail",
-          "instruction": "Human review flag, reviewer name and timestamp, AI version",
+          "title": "Аудиторский след",
+          "instruction": "Флаг проверки человеком, имя проверяющего и timestamp, версия AI",
           "format": "paragraph"
         }
       ]

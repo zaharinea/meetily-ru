@@ -379,8 +379,7 @@ pub async fn generate_meeting_summary(
                 total_tokens, token_threshold
             );
 
-            // Reserve 300 tokens for prompt overhead
-            let chunks = chunk_text(text, token_threshold - 300, 100);
+let chunks = chunk_text(text, token_threshold - 300, 100);
             let num_chunks = chunks.len();
             info!("Split transcript into {} chunks", num_chunks);
 
@@ -551,6 +550,7 @@ pub async fn generate_meeting_summary(
                 "English target with detected transcript language {:?}; running soft English normalization",
                 detected_transcript_language
             );
+);
             let normalized = english_markdown_after_normalization_result(
                 &english_markdown,
                 normalize_markdown_to_english(

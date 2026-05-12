@@ -1,26 +1,26 @@
 {
-  "name": "Standard Meeting Notes",
-  "description": "A standard template for general meetings, focusing on key outcomes and actions.",
+  "name": "Стандартные заметки встречи",
+  "description": "Стандартный шаблон для общих встреч с фокусом на ключевых итогах и действиях.",
   "sections": [
     {
-      "title": "Summary",
-      "instruction": "Provide a brief, one-paragraph executive summary of the entire meeting.",
+      "title": "Краткое резюме",
+      "instruction": "Дай краткое резюме всей встречи одним абзацем на русском языке.",
       "format": "paragraph"
     },
     {
-      "title": "Key Decisions",
-      "instruction": "List the most important decisions made during the meeting.",
+      "title": "Ключевые решения",
+      "instruction": "Перечисли самые важные решения, принятые во время встречи.",
       "format": "list"
     },
     {
-      "title": "Action Items",
-      "instruction": "List all assigned tasks with their owners and due date. Always add reference transcript segment and timestamp in the table.",
+      "title": "Задачи",
+      "instruction": "Перечисли все назначенные задачи с ответственными и сроками. Всегда добавляй в таблицу ссылку на фрагмент транскрипта и timestamp.",
       "format": "list",
-      "item_format": "| **Owner** | Task | Due | Reference Transcript Segment | Segment Time stamp |\n| --- | --- | --- | --- | --- |"
+      "item_format": "| **Ответственный** | Задача | Срок | Фрагмент транскрипта | Timestamp фрагмента |\n| --- | --- | --- | --- | --- |"
     },
     {
-      "title": "Discussion Highlights",
-      "instruction": "Summarize the main topics of discussion, key arguments, and important insights.",
+      "title": "Основные моменты обсуждения",
+      "instruction": "Обобщи основные темы обсуждения, ключевые аргументы и важные выводы.",
       "format": "paragraph"
     }
   ]
